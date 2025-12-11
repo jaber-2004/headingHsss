@@ -14,6 +14,8 @@ const Heading = (props) => {
 //     </>
 //   );
 // Single 
+
+
   let amin = props.text
     .replace("&", "<span style=color:#FF7628>")
     .replace("&", "</span>");
